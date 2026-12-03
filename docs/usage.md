@@ -745,7 +745,7 @@ Winapp will create this directory automatically when you run commands like `init
 If a teammate cloned the project and the build can't find the Windows SDK headers, run:
 
 ```powershell
-winapp restore --force-all
+winapp restore
 ```
 
-This reinstalls every package in `winapp.yaml` at the newest version available.
+This reinstalls the package versions pinned in `winapp.yaml`; it doesn't upgrade anything.
