@@ -739,3 +739,13 @@ $env:WINAPP_CLI_CACHE_DIRECTORY=d:\temp\.winapp
 ```
 
 Winapp will create this directory automatically when you run commands like `init` or `restore`.
+
+## Troubleshooting: restore after a fresh clone
+
+If a teammate cloned the project and the build can't find the Windows SDK headers, run:
+
+```powershell
+winapp restore --force-all
+```
+
+This reinstalls every package in `winapp.yaml` at the newest version available.
